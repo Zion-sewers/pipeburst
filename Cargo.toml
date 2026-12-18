@@ -10,7 +10,7 @@ version = "0.2.0"
 edition = "2024"
 rust-version = "1.85"
 license = "MIT"
-repository = "https://github.com/shovalbenjer/protobuf-fuzz-guard"
+repository = "https://github.com/Zion-sewers/protobuf-fuzz-guard"
 description = "Cross-language protobuf fuzz harness generator with CVE-pattern detection"
 
 [workspace.dependencies]
